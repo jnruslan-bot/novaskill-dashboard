@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NovaSkill · Собственный отдел продаж или аутсорсинг?</title>
+<link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+<body>
+<header><nav><strong><i>И</i> NovaSkill</strong><a href="#traffic">Продажи</a><a href="#team">Обработка</a><a href="#models">Сценарий</a><a href="#staff">Итоги</a><a href="#plan">План ↓</a></nav></header>
+<main>
+<section><small>NovaSkill · Июнь — август 2026</small>
+<h1>Собственный отдел продаж или аутсорсинг?</h1>
+<aside class="answer"><div>Запустить пилот собственного отдела продаж<small>Проверить, принесёт ли более быстрый ответ достаточно дополнительных продаж, чтобы улучшить финансовый результат с учётом затрат.</small></div><a class="cta" href="#plan">Показать рекомендацию ↓</a></aside>
+<article class="decision"><div id="chain"></div><div id="summaryCost"></div></article><div id="alertTop" role="alert"></div><div id="kpi"></div><a class="editLink" href="#models">Изменить сценарий ↓</a></section>
+<section id="traffic"><h2>Исходные данные и потенциал продаж</h2><p class="lead" id="compare"></p>
+<div class="grid"><article><div class="row"><h3>Обращения в день</h3><div id="months"></div></div>
+<div id="trend"></div><div id="growth"></div></article>
+<article><div class="row"><h3>Воронка из 100</h3><div id="types"></div></div><div id="funnel" aria-live="polite"></div><div id="gaps"></div><div id="conversion"></div></article></div></section>
+<section id="team"><h2>Эффективность текущего отдела</h2><p class="lead">Необходимо проверить причины задержек обработки и эффективность графика работы. Собственный отдел может обеспечить более прямой контроль, но его коммерческие преимущества необходимо подтвердить.</p>
+<div class="grid"><article><h3>Первое касание · медиана 8 ч 40 мин</h3><div id="speed"></div></article>
+<article><h3>Контакты в день · отдел работает ежедневно</h3><div id="peak"></div>
+<strong>64% контактов с 18:30 до 22:30</strong> · 36% в другое время.<br><small>Доля контактов не определяет трудозатраты. Пик обычно длится два дня. Максимум горячих заявок — 86 в день.</small></article></div><article class="models"><p><strong>Аутсорсинг · 12 менеджеров, в среднем 9,2 в смене.</strong> Управление и изменение процессов через подрядчика.</p><p><strong>Свой отдел.</strong> Прямое управление сотрудниками, графиком, мотивацией и приоритетами.</p><small>Гипотезы задержек — человеческий фактор, недостаточный контроль, распределение смен и приоритетов.</small><details><summary>Активность подрядчика за день</summary><div id="work"></div><small>Время на телефоне включает гудки. Попытки звонков не гарантируют разговора. Один клиент может получить несколько сообщений. Активность и полезное время учитываются отдельно.</small></details></article></section>
+<section id="models"><h2>Параметры сценария</h2>
+<p>Из истории переносятся только объёмы обращений. Трудозатраты вводятся отдельно, поскольку нормы времени для разных категорий неизвестны.</p>
+<article><div class="actions"><button id="take" class="cta">Взять данные выбранного месяца</button><span id="period"></span><button id="reset">Сбросить сценарий</button></div>
+<form id="scenario" novalidate><table id="params"><thead><tr><th>Показатель</th><th>База / оценка</th><th>Ваш сценарий</th></tr></thead><tbody id="fields"></tbody></table></form>
+<div id="notice" role="alert"></div>
+<details><summary>Основания ориентиров и допущения</summary>
+<p>Конверсии относятся ко всей воронке. Кадровый резерв не гарантирует покрытия пиков.</p>
+<p>История NovaSkill и норматив 48 ч в день при 7 ч за смену взяты из задания. Денежные суммы — сценарные оценки.</p><p><a href="https://hh.ru/blog/sales-manager?hhtmFrom=profession-report" target="_blank" rel="noopener noreferrer">Обзор hh.ru ↗</a> · Россия, осень 2026. Медиана предложений менеджерам по продажам и работе с клиентами — около 103 000 ₽. В расчёте принято 100 000 ₽ до НДФЛ.</p><p>Тариф подрядчика 100 000 ₽ и зарплата руководителя 180 000 ₽ заданы для сценария. Подтверждения этих сумм для NovaSkill нет.</p>
+<p>Нулевые доплаты по договору условны. Взносы 30% — сценарная ставка, применимость зависит от работодателя. Прочие расходы — проектное допущение.</p></details>
+<div id="quick" aria-live="polite"></div></article></section>
+<section id="staff"><h2>Результаты и сравнение затрат</h2><p id="start"></p>
+<div class="grid"><article id="result" aria-live="polite"></article><article id="cost"></article></div>
+<article class="models"><strong>Ожидаемые полные оплаты за 14 дней из дневной группы</strong><p id="paid"></p><small>Сценарная оценка. Группы могут пересекаться, поэтому оплаты не суммируются.</small></article></section>
+<section id="plan"><h2>План перехода</h2>
+<aside class="dark">Полный переход на собственный отдел целесообразен, если пилот подтвердит экономическую эффективность при сопоставимом объёме и качестве входящих обращений.</aside>
+<article class="models"><div class="grid three"><div><strong>1. Подготовка</strong><p>Проверить работу подрядчика и причины выпадения клиентов. Приоритет — горячие заявки, цель ответа до 15 минут. Для тёплых контактов — до 3 рабочих часов.</p></div>
+<div><strong>2. Пилот</strong><p>Оптимизировать текущий процесс и передать своей команде часть сопоставимого потока. Размер пилота определить по переданной нагрузке. Усилить вечерние смены.</p></div>
+<div><strong>3. Решение</strong><p>Сравнить фактические продажи, конверсию обеих групп, скорость ответа, стоимость содержания и финансовый результат команд.</p></div></div></article></section></main></body></html>

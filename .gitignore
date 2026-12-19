@@ -1,0 +1,17 @@
+# Local screenshots and previews
+/NovaSkill-*.jpg
+/preview*.jpg
+/screenshots/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+/nova-*/
+/.vercel/
+.env
+.env.*
